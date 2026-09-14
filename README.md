@@ -1,249 +1,47 @@
-<!-- ======================= HEADER ======================= -->
 <div align="center">
-  <h1>
-    👋 Hola, soy Gabriel
-    <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px" alt="wave"/>
-  </h1>
 
-  <h3>💻 Desarrollador | 🚀 Aprendiendo cosas cool todos los días</h3>
+# Gabriel Santiago Pico Santos
 
-  <p>
-    <img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=24&center=true&vCenter=true&width=700&height=60&lines=Backend+con+Django+%2B+DRF+%7C+JWT+%7C+PostgreSQL;Frontend+con+React+%7C+React+Native+(Expo);Construyendo+proyectos+reales+y+mejorando+cada+d%C3%ADa" alt="typing"/>
-  </p>
+### Backend Developer · Full Stack (Django · React · React Native) · Aprendiz SENA
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=Gabriel39807&label=Visitas%20al%20perfil&color=0e75b6&style=flat" alt="profile views"/>
-    <a href="https://github.com/Gabriel39807">
-      <img src="https://img.shields.io/github/followers/Gabriel39807?label=Followers&style=social" alt="followers"/>
-    </a>
-  </p>
+📍 Duitama, Boyacá, Colombia &nbsp;·&nbsp; 🟢 Buscando etapa práctica / etapa productiva — disponible de inmediato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_Pico-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-santiago-pico-santos)
+[![Email](https://img.shields.io/badge/Email-gasanpisan2007%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:gasanpisan2007@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-317_459_4543-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/573174594543)
+
 </div>
 
-<br/>
+## Sobre mí
 
-<div align="center">
-  <img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
-    width="100%"
-    alt="divider"
-  />
-</div>
+Tecnólogo en Análisis y Desarrollo de Software (SENA), con enfoque Full Stack. Construyo backends con Django/DRF, APIs REST seguras (JWT, OTP, RBAC) y las conecto con frontends en Next.js/React y apps móviles en React Native. Uso herramientas de IA (OpenAI API, n8n) para automatizar flujos de desarrollo y de negocio.
 
-<br/>
+## Proyecto destacado — S.A.D.I
 
-<!-- ======================= SOBRE MI ======================= -->
-<div align="center">
-  <h3>🧠 Sobre mí <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="hi"/></h3>
-  <img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
-    width="80%"
-    alt="divider"
-  />
-</div>
+**Sistema de Acceso Digital Institucional** — plataforma Full Stack para control de accesos, gestión de turnos y auditoría de equipos tecnológicos.
 
-<br/>
+- Backend: Django REST Framework · PostgreSQL (Supabase) · Redis
+- Auth: JWT con refresh por dispositivo · OTP por correo · RBAC (4 roles)
+- Frontend: Next.js + TypeScript · Móvil: Expo React Native
+- CI/CD: GitHub Actions → Vercel + Render, con pruebas automatizadas (Pytest)
 
-<div align="left">
-  <p>
-    <img align="right" height="220" width="260"
-      src="https://raw.githubusercontent.com/SubhadeepZilong/SubhadeepZilong/main/icons/animation_500_kxa883sd.gif"
-      alt="dev animation"
-    />
-  </p>
+🔗 [Repositorio](https://github.com/Gabriel39807/S.A.D.I)
 
-  <p>
-    Soy un desarrollador apasionado por la tecnología, el código limpio y aprender cosas nuevas.
-    Me gusta construir proyectos, experimentar y mejorar un poco cada día 🚀
-  </p>
+## Stack técnico
 
-  <ul>
-    <li>🔭 Actualmente trabajando en: <b>Mis propios proyectos</b></li>
-    <li>🌱 Aprendiendo: <b>Backend, Frontend y DevOps</b></li>
-    <li>⚡ Dato random: <i>Me encanta resolver problemas difíciles</i></li>
-  </ul>
-</div>
+![Skills](https://skillicons.dev/icons?i=python,django,postgres,react,nextjs,ts,js,reactnative,expo,docker,git,github,figma,vscode&perline=8)
 
-<br/><br/>
-
-<!-- ======================= TECNOLOGÍAS ======================= -->
-<div align="center">
-  <h3>🛠️ Tecnologías y herramientas <img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="35" alt="tools"/></h3>
-  <img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
-    width="80%"
-    alt="divider"
-  />
-</div>
-
-<br/>
+## Estadísticas de GitHub
 
 <div align="center">
-  <img
-    src="https://skillicons.dev/icons?i=python,django,postgres,sqlite,javascript,react,html,css,reactnative,expo,git,github,nodejs,npm,postman,figma,vscode&perline=8"
-    alt="skills"
-  />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gabriel39807&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel39807&layout=compact&theme=default&hide_border=true" alt="Top languages" />
 </div>
-
-<br/>
-
-<!-- ======================= ESTADÍSTICAS ======================= -->
-<div align="center">
-  <h3>📊 Estadísticas de GitHub <img src="https://media.giphy.com/media/QvpqTCiEcwtvx6wwJK/giphy.gif" width="28" alt="stats"/></h3>
-  <img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
-    width="80%"
-    alt="divider"
-  />
-</div>
-
-<br/>
-
-<!-- ✅ Estas imágenes las generará GitHub Actions en tu repo -->
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/Gabriel39807/Gabriel39807/main/assets/metrics.svg"
-    alt="metrics"
-    width="95%"
-  />
-</div>
-
-<br/>
-
-<!-- ======================= Racha (esta sí te está cargando) ======================= -->
-<div align="center">
-  <h3>🔥 Racha</h3>
-  <img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
-    width="80%"
-    alt="divider"
-  />
-</div>
-
-<br/>
-
-<p align="center">
-  <img height="140" width="140"
-    src="https://raw.githubusercontent.com/GovindSingh9447/GovindSingh9447/main/WEBP/left.webp"
-    alt="left wing"
-  />
-  <img
-    src="https://streak-stats.demolab.com?user=Gabriel39807&amp;theme=tokyonight&amp;hide_border=true"
-    alt="streak"
-  />
-  <img height="140" width="140"
-    src="https://raw.githubusercontent.com/GovindSingh9447/GovindSingh9447/main/WEBP/right.webp"
-    alt="right wing"
-  />
-</p>
-
-<br/>
-
-
-<!-- ======================= TABLA LENGUAJES ======================= -->
-<div align="center">
-  <h3>📌 Lenguajes en mis repos <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="28" alt="chart"/></h3>
-  <img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
-    width="80%"
-    alt="divider"
-  />
-</div>
-
-<br/>
-
-<table align="center">
-  <tr>
-    <th align="left">Lenguaje</th>
-    <th align="center">%</th>
-    <th align="left">Progreso</th>
-  </tr>
-  <tr>
-    <td>🐍 Python</td>
-    <td align="center"><b>__%</b></td>
-    <td>██████████░░░░░░░░░░</td>
-  </tr>
-  <tr>
-    <td>🟦 JavaScript</td>
-    <td align="center"><b>__%</b></td>
-    <td>████████░░░░░░░░░░░░</td>
-  </tr>
-  <tr>
-    <td>⚛️ React</td>
-    <td align="center"><b>__%</b></td>
-    <td>██████░░░░░░░░░░░░░░</td>
-  </tr>
-  <tr>
-    <td>📱 React Native</td>
-    <td align="center"><b>__%</b></td>
-    <td>█████░░░░░░░░░░░░░░░</td>
-  </tr>
-  <tr>
-    <td>🗄️ SQL</td>
-    <td align="center"><b>__%</b></td>
-    <td>████░░░░░░░░░░░░░░░░</td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ======================= SNAKE ======================= -->
-<div align="center">
-  <h3>🐍 Snake de contribuciones <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="26" alt="snake"/></h3>
-  <img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
-    width="80%"
-    alt="divider"
-  />
-</div>
-
-<br/>
 
 <div align="center">
-  <img
-    src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg"
-    alt="Snake Game"
-  />
+<img src="https://streak-stats.demolab.com?user=Gabriel39807&theme=default&hide_border=true" alt="streak stats" />
 </div>
 
-<br/>
+---
 
-<!-- ======================= CONTACTO ======================= -->
-<div align="center">
-  <h3>📫 Información de Contacto <img src="https://media.giphy.com/media/3o7aCTfyhYawdOXcFW/giphy.gif" width="28" alt="mail"/></h3>
-  <img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
-    width="80%"
-    alt="divider"
-  />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="mailto:gpico398@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email%201-gpico398%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="email 1"
-    />
-  </a>
-
-  <a href="mailto:gasanpisan2007@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email%202-gasanpisan2007%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="email 2"
-    />
-  </a>
-
-  <a href="https://wa.me/573174594543" target="_blank" rel="noreferrer">
-    <img
-      src="https://img.shields.io/badge/WhatsApp-%2B57%203174594543-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"
-      alt="whatsapp"
-    />
-  </a>
-
-  <br/><br/>
-
-  ✨ <i>Gracias por pasarte por mi perfil</i> ✨
-  <br/>
-  ⭐ <b>No olvides dejar una estrella si te gusta algún repo</b> ⭐
-</div>
+⭐ Si te sirve algún repositorio, una estrella se agradece.
