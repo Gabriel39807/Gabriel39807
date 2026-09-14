@@ -31,12 +31,7 @@ Tecnólogo en Análisis y Desarrollo de Software (SENA), con enfoque Full Stack.
 
 ![Skills](https://skillicons.dev/icons?i=python,django,postgres,react,nextjs,ts,js,reactnative,expo,docker,git,github,figma,vscode&perline=8)
 
-## Estadísticas de GitHub
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gabriel39807&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel39807&layout=compact&theme=default&hide_border=true" alt="Top languages" />
-</div>
+## Actividad en GitHub
 
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=Gabriel39807&theme=default&hide_border=true" alt="streak stats" />
