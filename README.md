@@ -2,9 +2,9 @@
 
 # Gabriel Santiago Pico Santos
 
-### Backend Developer · Full Stack (Django · React · React Native) · Aprendiz SENA
+### Desarrollador de Software · Backend y Full Stack (Django · React · React Native)
 
-📍 Duitama, Boyacá, Colombia &nbsp;·&nbsp; 🟢 Buscando etapa práctica / etapa productiva — disponible de inmediato
+📍 Duitama, Boyacá, Colombia
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_Pico-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-santiago-pico-santos)
 [![Email](https://img.shields.io/badge/Email-gasanpisan2007%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:gasanpisan2007@gmail.com)
